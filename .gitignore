@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data
+data/*.csv
+data/*.xlsx
+*.h5
+*.pkl
+
+# Results (선택적)
+# results/models/
+# results/figures/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary
+*.tmp
+*.bak
+*~
+```
+
+---
+
+## 📂 **Push할 파일 목록**
+
+### ✅ **반드시 포함:**
+```
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── src/              (모든 .py 파일)
+├── experiments/      (모든 실험 스크립트)
+├── results/figures/  (모든 그래프)
+├── docs/             (발표 자료)
+└── demo/             (데모 앱, 있다면)
+```
+
+### ⚠️ **선택적:**
+```
+├── data/             (크기에 따라)
+├── results/models/   (모델 파일 용량 주의)
+└── notebooks/        (정리된 것만)
+```
+
+### ❌ **제외:**
+```
+- 원본 데이터 (용량 큼)
+- 중간 실험 파일
+- __pycache__
+- .ipynb_checkpoints
+```
+
+---
+
+## 🌐 **dooseok913.github.io 구성**
+
+### 폴더 구조:
+```
+dooseok913.github.io/
+│
+├── index.html           ⭐ 메인 포트폴리오
+├── style.css
+├── script.js
+│
+├── projects/
+│   └── seoul-sales/
+│       ├── index.html   프로젝트 상세
+│       ├── demo.html    대화형 데모
+│       └── assets/      이미지, 그래프
+│
+└── videos/
+    └── embed.html       유튜브 임베드
